@@ -30,3 +30,9 @@ stock-dashboard/
 │   │   └── App.js         # Main application logic
 │   └── package.json       # Node dependencies
 └── docker-compose.yml     # Redis container configuration
+
+## Output
+
+
+https://github.com/user-attachments/assets/c2afaa31-4ac2-4078-98a4-545240696dc3
+
